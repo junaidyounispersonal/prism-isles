@@ -1,0 +1,14 @@
+extern const GeoLayout coral_harbor_area_1_geo[];
+extern const GeoLayout coral_harbor_area_1[];
+extern const Collision coral_harbor_area_1_collision[];
+extern const MacroObject coral_harbor_area_1_macro_objs[];
+extern Gfx coral_harbor_dl_material_revert_render_settings[];
+extern Vtx coral_harbor_dl_opaque_vtx[3021];
+extern Gfx coral_harbor_dl_opaque_tri[];
+extern Vtx coral_harbor_dl_water_vtx[180];
+extern Gfx coral_harbor_dl_water_tri[];
+extern Gfx mat_coral_harbor_vertex_color[];
+extern Gfx mat_coral_harbor_water[];
+extern Gfx mat_revert_coral_harbor_water[];
+extern Gfx coral_harbor_dl_opaque[];
+extern Gfx coral_harbor_dl_water[];
